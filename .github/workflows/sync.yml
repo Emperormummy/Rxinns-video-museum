@@ -2,7 +2,7 @@ name: Sync upstream
 
 on:
   schedule:
-    - cron: '0 3 * * *'   # 每天 UTC 03:00，北京时间 11:00
+    - cron: '12 3 * * *'   # 每天 UTC 03:00，北京时间 11:00
   workflow_dispatch:       # 允许手动点运行
 
 permissions:
